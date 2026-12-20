@@ -1,0 +1,12 @@
+{
+  "--install --add-users` from a sites folder (dev, test, sandboxes, demos):": "--install --add-users` من مجلد مواقع (dev وtest وsandboxes وdemos):",
+  "\"` runs a command of the binary in the web container,": "\"` يشغّل أمرًا من الملف التنفيذي داخل حاوية الويب،",
+  "` says what the app is; `--memos \"": "` يعرض ما هو التطبيق؛ `--memos \"",
+  "` sets up webship-js with the Memos step pack; `--run` runs the suite.": "` يُعدّ webship-js مع حزمة خطوات Memos؛ و`--run` يشغّل مجموعة الاختبارات.",
+  "`bash cmd-memos-project.sh": "`bash cmd-memos-project.sh",
+  "`bash cmd-tools-memos-cli.sh": "`bash cmd-tools-memos-cli.sh",
+  "`bash cmd-tools-testing.sh": "`bash cmd-tools-testing.sh",
+  "Memos": "Memos",
+  "served as a daemon of a DDEV project of type generic (no database container: the data is in a SQLite file of the app; the web container capped at 1 GB) at https://": "يُقدَّم كخدمة خلفية في مشروع DDEV من النوع generic (بلا حاوية قاعدة بيانات: البيانات في ملف SQLite خاص بالتطبيق؛ حاوية الويب محدودة بـ 1 GB) على https://",
+  "A builder for apps of the open-source, self-hosted notes app Memos (its release binary, the default accounts and their notes), and its container's tools": "منشئ لتطبيقات الملاحظات مفتوحة المصدر والمستضافة ذاتيًا Memos (ملفها التنفيذي الرسمي والحسابات الافتراضية وملاحظاتها)، وأدوات حاويتها"
+}
